@@ -1,0 +1,10 @@
+My name is Naeem Jan and I am a student at Riphah International University.
+Our teacher assigned us an essay about the importance of programming and logic building.
+
+Programming education improves reasoning skills and helps learners approach challenges
+step by step. Concepts like loops, conditions, and problem decomposition are essential
+for software engineering students.
+
+Although I talked with Alwerad Khan and Hassan Khan about the assignment,
+I expressed my ideas independently. This essay represents my own thoughts
+as a student studying at Riphah International University.

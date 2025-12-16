@@ -1,0 +1,12 @@
+My name is Alwerad Khan and I study Software Engineering at Riphah International University.
+We were given an essay task to explain how programming skills improve problem solving.
+
+At Riphah International University, students learn data structures and algorithms to
+develop logical thinking and analytical ability. This assignment focuses on how
+DSA concepts help students design efficient solutions.
+
+While working on this essay task, I realized that structured thinking is important
+for solving real world problems. I discussed the topic with my classmates Naeem Jan
+and Hassan Khan, but I wrote this essay in my own words.
+
+This essay reflects my personal understanding as a student of Riphah International University.
